@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project(hello_algo_C_Cplus)
+
+
+add_subdirectory(codes/c)
+add_subdirectory(codes/cpp)
